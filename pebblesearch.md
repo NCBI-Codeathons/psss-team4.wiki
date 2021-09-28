@@ -4,15 +4,32 @@ RefSeq: [`NC_024711.1`](https://www.ncbi.nlm.nih.gov/nuccore/NC_024711.1)
 
 Running pebblesearch with this yields top hit [`SRR029696`](https://trace.ncbi.nlm.nih.gov/Traces/sra/?run=SRR029696) with score `466.74`.
 
-Here is the genome coverage for `SRR029696` aligned against `NC_024711.1`:
+Here is the genome coverage for `SRR029696` aligned against `NC_024711.1` using `bwa mem` (BLASTN yielded poor results):
 
 ```
 > bedtools genomecov -ibam SRR029696.bam
 
-Query_1	0	60102	97065	0.619193
-Query_1	1	8588	97065	0.0884768
-Query_1	2	7474	97065	0.0769999
+NC_024711.1	1	60	97065	0.000618142
+NC_024711.1	2	132	97065	0.00135991
+NC_024711.1	3	157	97065	0.00161747
+NC_024711.1	4	404	97065	0.00416216
+NC_024711.1	5	1537	97065	0.0158348
+NC_024711.1	6	3263	97065	0.0336166
+NC_024711.1	7	5168	97065	0.0532427
+NC_024711.1	8	6718	97065	0.0692114
+NC_024711.1	9	8722	97065	0.0898573
+NC_024711.1	10	9616	97065	0.0990676
+NC_024711.1	11	10150	97065	0.104569
+NC_024711.1	12	9149	97065	0.0942564
+NC_024711.1	13	9360	97065	0.0964302
+NC_024711.1	14	7809	97065	0.0804512
+NC_024711.1	15	6874	97065	0.0708185
+NC_024711.1	16	5260	97065	0.0541905
+NC_024711.1	17	4052	97065	0.0417452
+NC_024711.1	18	2733	97065	0.0281564
+NC_024711.1	19	1731	97065	0.0178334
+NC_024711.1	20	1382	97065	0.0142379
 ...
 ```
 
-61.9% of `NC_024711.1` is not covered by `SRR029696`. We would expect the top hit to have high coverage, therefore the pebblesearch index is insufficient for crAssphage.
+`NC_024711.1` is fully covered by `SRR029696`, therefore the pebblesearch index is sufficient for crAssphage.
