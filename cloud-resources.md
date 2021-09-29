@@ -17,3 +17,5 @@ VM Instance: `psss-team4`
 Software installed: 
 * `elastic-blast 0.1.9`
 * `BLAST+ 2.12.0`
+* `SRA toolkit 2.11.1`
+* `/usr/local/bin/psearch_gcp.sh`
