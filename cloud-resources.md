@@ -13,3 +13,7 @@ Bucket: `gs://psss-team4`
 VM Instance: `psss-team4`
 
 - `gcloud compute ssh psss-team4 --zone us-east4-c`
+
+Software installed: 
+* `elastic-blast 0.1.9`
+* `BLAST+ 2.12.0`
