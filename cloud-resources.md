@@ -37,5 +37,5 @@ Software installed:
 Usage examples:
 
 - `gcloud functions call get_fasta --data='{"run_accession": "ERR164407"}'` ([for testing only](https://cloud.google.com/sdk/gcloud/reference/functions/call))
-- `curl -X POST "https://us-east4-codeathon-psss-2021.cloudfunctions.net/get_fasta" -H "Content-Type:application/json"  -d '{"run_accession": "ERR164407"}'`
+- `curl -X POST "https://us-east4-codeathon-psss-2021.cloudfunctions.net/get_fasta" -H "Content-Type:application/json" -d '{"run_accession": "ERR164407", "upload_bucket": "psss-team4", "upload_prefix": "victorlin-test-fasta/"}'`
     - [run in parallel](https://serverfault.com/questions/456490/execute-curl-requests-in-parallel-in-bash)
