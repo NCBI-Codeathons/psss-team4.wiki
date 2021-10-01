@@ -10,6 +10,8 @@ Bucket: `gs://psss-team4`
 
 ### Compute
 
+#### VM
+
 VM Instance: `psss-team4`
 
 - `gcloud compute ssh psss-team4 --zone us-east4-c --ssh-flag=-A`
@@ -27,3 +29,13 @@ Software installed:
 * `BLAST+ 2.12.0`
 * `SRA toolkit 2.11.1`
 * `/usr/local/bin/psearch_gcp.sh`
+
+#### Cloud Function
+
+[`get-fasta`](https://console.cloud.google.com/functions/details/us-central1/get_fasta)
+
+Usage examples:
+
+- `gcloud functions call get_fasta --data='{"run_accession": "ERR164407"}'` ([for testing only](https://cloud.google.com/sdk/gcloud/reference/functions/call))
+- `curl -X POST "https://us-central1-codeathon-psss-2021.cloudfunctions.net/get_fasta" -H "Content-Type:application/json"  -d '{"run_accession": "ERR164407"}'`
+    - TODO: add permissions for this to work
