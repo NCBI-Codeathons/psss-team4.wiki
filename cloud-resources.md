@@ -12,7 +12,7 @@ Bucket: `gs://psss-team4`
 
 VM Instance: `psss-team4`
 
-- `gcloud compute ssh psss-team4 --zone us-east4-c`
+- `gcloud compute ssh psss-team4 --zone us-east4-c --ssh-flag=-A`
 
 To copy from your localhost to that instance:
 
