@@ -10,6 +10,11 @@
 - Acidianus filamentous virus 1 NC_005830.1 (https://www.ncbi.nlm.nih.gov/nuccore/45655866?sat=51&satkey=72306780)
 - ancient caribou feces virus NC_024907.1 (https://www.ncbi.nlm.nih.gov/nuccore/NC_024907.1)
 
+## Software Versions
+
+- BLAST+ version: 2.12.0
+- ElasticBLAST version: 0.1.9
+
 ## Workflow
 
 For each input sequence:
